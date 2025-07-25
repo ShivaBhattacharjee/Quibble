@@ -38,7 +38,7 @@ const Chat = () => {
         },
     ];
     const model = genAI.getGenerativeModel({
-        model: "gemini-pro",
+        model: "gemini-2.0-flash",
         safetySettings,
     });
 
